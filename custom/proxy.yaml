@@ -1,0 +1,65 @@
+payload:
+  # Shared development API, ahead of the Sukka AI rules.
+  - DOMAIN,api.github.com
+  # Personal proxy exceptions.
+  - DOMAIN-KEYWORD,civitai.com
+  - DOMAIN-KEYWORD,wiki.metacubex.one
+  - DOMAIN-KEYWORD,z-library
+  - DOMAIN-KEYWORD,hub.sp-tarkov
+  - DOMAIN-KEYWORD,moe-acg.com
+  - DOMAIN-KEYWORD,lightnovel.us
+  - DOMAIN-KEYWORD,repo.panda-lang.org
+  - DOMAIN-KEYWORD,port.nomao.top
+  - DOMAIN-KEYWORD,nodeseek.com
+  - DOMAIN-KEYWORD,linux.do
+  - DOMAIN-SUFFIX,maven.minecraftforge.net
+  - DOMAIN-KEYWORD,tokenpocket.pro
+  - DOMAIN-KEYWORD,8comic.com
+  - DOMAIN-KEYWORD,itch.io
+  - DOMAIN-KEYWORD,forgecdn.net
+  - DOMAIN-SUFFIX,api.curseforge.com
+  - DOMAIN-SUFFIX,libraries.minecraft.net
+  - DOMAIN-SUFFIX,api.modrinth.com
+  - DOMAIN-SUFFIX,meta.prismlauncher.org
+  - DOMAIN-SUFFIX,resources.download.minecraft.net
+  - DOMAIN-KEYWORD,pingme.tel
+  - DOMAIN-KEYWORD,nikke-
+  - DOMAIN-KEYWORD,intlgame.com
+  - DOMAIN-KEYWORD,po18
+  # Emby endpoints.
+  - DOMAIN-SUFFIX,313445.xyz
+  - DOMAIN-SUFFIX,cn2gias.uk
+  - DOMAIN-SUFFIX,emby.bangumi.ca
+  - DOMAIN-SUFFIX,ykk.emby.moe
+  - DOMAIN-SUFFIX,random.ouonet.org
+  - DOMAIN-SUFFIX,emby.wtf
+  - DOMAIN-SUFFIX,a1.zdz.plus
+  - DOMAIN-SUFFIX,a2.zdz.plus
+  # Steam regional servers.
+  - DOMAIN,ext1-hkg1.steamserver.net
+  - DOMAIN,ext2-hkg1.steamserver.net
+  - DOMAIN,ext3-hkg1.steamserver.net
+  - DOMAIN,ext4-hkg1.steamserver.net
+  - DOMAIN,ext5-hkg1.steamserver.net
+  - DOMAIN,ext6-hkg1.steamserver.net
+  - DOMAIN,ext7-hkg1.steamserver.net
+  - DOMAIN,ext1-tyo3.steamserver.net
+  - DOMAIN,ext2-tyo3.steamserver.net
+  - DOMAIN,ext3-tyo3.steamserver.net
+  - DOMAIN,ext4-tyo3.steamserver.net
+  - DOMAIN,ext1-sgp1.steamserver.net
+  - DOMAIN,ext2-sgp1.steamserver.net
+  - DOMAIN,ext3-sgp1.steamserver.net
+  - DOMAIN,ext4-sgp1.steamserver.net
+  - DOMAIN,ext1-lax1.steamserver.net
+  - DOMAIN,ext2-lax1.steamserver.net
+  # Google push messaging endpoints previously routed through the daily proxy.
+  - DOMAIN,alt1-mtalk.google.com
+  - DOMAIN,alt2-mtalk.google.com
+  - DOMAIN,alt3-mtalk.google.com
+  - DOMAIN,alt4-mtalk.google.com
+  - DOMAIN,alt5-mtalk.google.com
+  - DOMAIN,alt6-mtalk.google.com
+  - DOMAIN,alt7-mtalk.google.com
+  - DOMAIN,alt8-mtalk.google.com
+  - DOMAIN,mtalk.google.com

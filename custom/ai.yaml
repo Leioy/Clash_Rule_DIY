@@ -1,0 +1,24 @@
+payload:
+  # AI-specific endpoints supplementing the Sukka AI rules.
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,notebooklm-pa.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+  - DOMAIN-WILDCARD,*-aiplatform.googleapis.com
+  - DOMAIN-SUFFIX,pplx.ai
+  - DOMAIN-SUFFIX,perplexity.com
+  - DOMAIN-SUFFIX,poecdn.net
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,api2.cursor.sh
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,openrouter.ai
+  # GitHub Copilot dedicated endpoints. Shared GitHub APIs follow custom/proxy.yaml.
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,origin-tracker.githubusercontent.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
+  - DOMAIN,copilot-reports.github.com

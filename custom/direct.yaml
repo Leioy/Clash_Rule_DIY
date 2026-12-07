@@ -1,0 +1,33 @@
+payload:
+  # Domestic AI services. Use exact hosts for shared cloud platforms.
+  - DOMAIN-SUFFIX,deepseek.com
+  - DOMAIN,tongyi.aliyun.com
+  - DOMAIN-SUFFIX,tongyi.com
+  - DOMAIN,dashscope.aliyuncs.com
+  - DOMAIN,bailian.console.aliyun.com
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,kimi.moonshot.cn
+  - DOMAIN,api.moonshot.cn
+  - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN,yuanbao.tencent.com
+  - DOMAIN,yiyan.baidu.com
+  - DOMAIN,chatglm.cn
+  - DOMAIN,open.bigmodel.cn
+  # Existing Steam download routing. Specific overseas servers match custom/proxy.yaml first.
+  - DOMAIN-SUFFIX,steamserver.net
+  - DOMAIN,csgo.wmsj.cn
+  - DOMAIN,dl.steam.clngaa.com
+  - DOMAIN,dl.steam.ksyna.com
+  - DOMAIN,dota2.wmsj.cn
+  - DOMAIN,st.dl.bscstorage.net
+  - DOMAIN,st.dl.eccdnx.com
+  - DOMAIN,st.dl.pinyuncloud.com
+  - DOMAIN,steampipe.steamcontent.tnkjmec.com
+  - DOMAIN,steampowered.com.8686c.com
+  - DOMAIN,steamstatic.com.8686c.com
+  - DOMAIN,wmsjsteam.com
+  - DOMAIN,xz.pphimalayanrt.com
+  - DOMAIN-SUFFIX,cm.steampowered.com
+  - DOMAIN-SUFFIX,steamchina.com
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamusercontent.com
