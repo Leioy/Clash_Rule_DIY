@@ -22,3 +22,5 @@ payload:
   - DOMAIN,origin-tracker.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,copilot-reports.github.com
+  # Claude API inbound range: https://platform.claude.com/docs/en/api/ip-addresses
+  - IP-CIDR,153.61.224.0/22,no-resolve
