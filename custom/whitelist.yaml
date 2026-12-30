@@ -1,0 +1,3 @@
+payload:
+  # Route these exceptions through the daily proxy before ad blocking.
+  - DOMAIN,click.redditmail.com
